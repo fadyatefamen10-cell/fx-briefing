@@ -1,31 +1,3 @@
-📊 ملخص السوق — 2026-12-01 10:11 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3675.10
-الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 39 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 4157.70 | متوسط الحركة اليومية (ATR) 118.44
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • Gold price heads for third monthly drop on higher dollar and rate-hike bets - Mining.com
-  • The New York Times. . Record-breaking demand for gold is fueling a boom in illegal and informal mines in Madagascar. The conditions in those mines are contributing to a surge in tuberculosis. - Facebook
-  • Montage Gold Corp. (MAU.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +1 من 7)
-
-*اليورو/دولار* — السعر 1.0916
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 30 | MACD سالب
-دعم قريب 1.0866 | مقاومة قريبة 1.1275 | متوسط الحركة اليومية (ATR) 0.0067
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • EUR/USD Breakdown May Be a Trap for Bears - FOREX.com
-  • EUR/USD (EURUSD=X) Live Rate, Chart & News - Yahoo Finance - Yahoo! Finance Canada
-  • EURUSD: Euro Sinks to 20-Month Low as Dollar Strength and Fiscal Woes Weigh - TradingView
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -2 من 7)
-
-*الاسترليني/دولار* — السعر 1.3076
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 35 | MACD سالب
-دعم قريب 1.3013 | مقاومة قريبة 1.3502 | متوسط الحركة اليومية (ATR) 0.0075
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD, USD/CAD, GBP/USD Weekly Technical Outlook - StoneX
-  • GBP/USD Returns to Yearly Lows for FOREXCOM:GBPUSD by FOREXcom - TradingView
-  • GBP/USD Price Forecast: Strengthens to near 1.3050, but negative tone prevails under 100-day SMA - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -4 من 7)
-مستويات للدراسة: دخول ~1.3076 | وقف 1.3188 | هدف 1.2908 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-01 14:35 القاهرة
+السعر الفوري 3671.2 | عقود آجلة 3689.4 | الفرق -18.2
+لا توجد فرصة الآن: انتظار.
