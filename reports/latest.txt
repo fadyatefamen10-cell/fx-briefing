@@ -1,33 +1,3 @@
-📊 ملخص السوق — 2026-12-02 10:05 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3635.80
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 38 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 4157.70 | متوسط الحركة اليومية (ATR) 117.69
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • Gold Price Forecast: Dollar Breakout Tests Recovery as Yields Climb - FXEmpire
-  • Gold subdued as investors await US jobs data - Reuters
-  • Gold’s ‘disappointing year’ prompts UBS to cut year-end price forecast to $4,250/oz - Kitco
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~3635.80 | وقف 3812.34 | هدف 3370.99 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0866
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 27 | MACD سالب
-دعم قريب 1.0854 | مقاومة قريبة 1.1271 | متوسط الحركة اليومية (ATR) 0.0063
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • Euro Technical Outlook: EUR/USD November Breakdown Holds—Bears Face Exhaustion Risk - StoneX
-  • Morning briefing: EUR/USD is bearish towards 1.0800 - FXStreet
-  • EUR/USD(EURUSD) Real-time Exchange Rate Trend Today - Moomoo
-التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~1.0866 | وقف 1.0961 | هدف 1.0723 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.3019
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 32 | MACD سالب
-دعم قريب 1.3011 | مقاومة قريبة 1.3500 | متوسط الحركة اليومية (ATR) 0.0070
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • GBP/USD forecast: Pound set to break $1.30 barrier? | Technical Tuesday - FOREX.com
-  • GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance Singapore
-  • Pound Sterling Price News and Forecast: GBP/USD retreats as US job openings reach two-year high - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
-مستويات للدراسة: دخول ~1.3019 | وقف 1.3124 | هدف 1.2862 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-02 14:49 القاهرة
+السعر الفوري 3641.8 | عقود آجلة 3662.4 | الفرق -20.6
+لا توجد فرصة الآن: انتظار.
