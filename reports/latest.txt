@@ -1,3 +1,33 @@
-🥇 مراقب الدهب v2 — 2026-12-04 08:55 القاهرة
-السعر الفوري 3648.0 | عقود آجلة 3673.3 | الفرق -25.3
-لا توجد فرصة الآن: انتظار.
+📊 ملخص السوق — 2026-12-04 08:59 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3669.50
+الاتجاه: يومي هابط قوي | ساعة هابط | RSI 42 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 4157.70 | متوسط الحركة اليومية (ATR) 125.74
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off - Reuters
+  • Gold Price Today on December 03, 2026 - USA Today
+  • Gold Price Forecast: Can Nonfarm Payrolls confirm bullish reversal? - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
+مستويات للدراسة: دخول ~3669.50 | وقف 3858.11 | هدف 3386.58 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0807
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 23 | MACD سالب
+دعم قريب 1.0807 | مقاومة قريبة 1.1251 | متوسط الحركة اليومية (ATR) 0.0063
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • Euro Technical Outlook: EUR/USD November Breakdown Holds—Bears Face Exhaustion Risk - StoneX
+  • EUR/USD Forecast: Euro Weakness Persists Ahead of NFP - FOREX.com
+  • EUR/USD Price Forecast: Downside likely extend towards 1.0733 - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
+مستويات للدراسة: دخول ~1.0807 | وقف 1.0901 | هدف 1.0666 (نسبة 1:1.5)
+
+*الاسترليني/دولار* — السعر 1.2943
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 27 | MACD سالب
+دعم قريب 1.2943 | مقاومة قريبة 1.3459 | متوسط الحركة اليومية (ATR) 0.0072
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • British Pound Technical Outlook: GBP/USD Breaks Below 1.30—Bears Face Critical Support Test - FOREX.com
+  • GBP/USD (GBPUSD=X) Live Rate, Chart & News - Yahoo Finance - Yahoo! Finance Canada
+  • U.S. Dollar Tests Yearly Highs As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire
+التوصية: بيع (ميل هابط) (نتيجة -4 من 7)
+مستويات للدراسة: دخول ~1.2943 | وقف 1.3051 | هدف 1.2781 (نسبة 1:1.5)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
