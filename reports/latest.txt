@@ -1,4 +1,31 @@
-🥇 مراقب الدهب v2 — 2026-12-04 21:47 القاهرة
-السعر الفوري 3783.4 | عقود آجلة 3802.4 | الفرق -19.0
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 1 صفقة، مجموع +1.4R
+📊 ملخص السوق — 2026-12-05 08:56 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3783.30
+الاتجاه: يومي هابط | ساعة صاعد قوي | RSI 48 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 4157.70 | متوسط الحركة اليومية (ATR) 129.57
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • Gold Price Forecast: November’s Capitulation Sets the Stage for $10,000 - FXEmpire
+  • Gold Price Today on December 04, 2026 - USA Today
+  • Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report - Yahoo Finance
+التوصية: شراء (ميل صاعد) (نتيجة +3 من 7)
+مستويات للدراسة: دخول ~3783.30 | وقف 3588.94 | هدف 4074.84 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0813
+الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 23 | MACD سالب
+دعم قريب 1.0792 | مقاومة قريبة 1.1251 | متوسط الحركة اليومية (ATR) 0.0065
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • EUR/USD forecast: euro stays vulnerable as dollar holds - FOREX.com
+  • EUR/USD(EURUSD) Real-time Exchange Rate Trend Today - Moomoo
+  • EUR/USD forecast: fed and ECB policy divergence pressures the euro - Equiti Global
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -2 من 7)
+
+*الاسترليني/دولار* — السعر 1.2966
+الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 29 | MACD سالب
+دعم قريب 1.2920 | مقاومة قريبة 1.3459 | متوسط الحركة اليومية (ATR) 0.0074
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • GBP/USD Analysis: Sterling Returns to Yearly Lows - StoneX
+  • U.S. Dollar Retreats After Weak NFP Report: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire
+  • US Dollar Price Action Setups: EUR/USD, USD/JPY, GBP/USD - FOREX.com
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -2 من 7)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
