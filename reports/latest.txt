@@ -1,31 +1,5 @@
-📊 ملخص السوق — 2026-12-06 08:55 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3783.30
-الاتجاه: يومي هابط | ساعة صاعد قوي | RSI 48 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 4157.70 | متوسط الحركة اليومية (ATR) 129.57
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Gold Rate Today in India, 06 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo
-  • Gold price drop draws some Indian buyers back, others wait for deeper fall - Mining.com
-  • UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027 - Yahoo Finance
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +1 من 7)
-
-*اليورو/دولار* — السعر 1.0813
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 23 | MACD سالب
-دعم قريب 1.0792 | مقاومة قريبة 1.1251 | متوسط الحركة اليومية (ATR) 0.0065
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • EUR/USD Forecast: Pressure on the Euro Continues to Build - StoneX
-  • EUR/USD outlook: euro back above 1.1000 as dollar rally loses steam - FOREX.com
-  • Euro DEC1 (6E3112) Futures Forum and Discussion - Moomoo
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +0 من 7)
-
-*الاسترليني/دولار* — السعر 1.2988
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 32 | MACD سالب
-دعم قريب 1.2920 | مقاومة قريبة 1.3459 | متوسط الحركة اليومية (ATR) 0.0071
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • GBP/USD Support Collapse Ends the Pound's Long Resilience - StoneX
-  • British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com
-  • US Dollar Price Action Setups: USD/JPY, USD/CAD, EUR/USD, GBP/USD - FOREX.com
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~1.2988 | وقف 1.3095 | هدف 1.2827 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-07 01:37 القاهرة
+السعر الفوري 3801.5 | عقود آجلة 3827.0 | الفرق -25.5
+⚠️ شموع ياهو متأخرة (ساعة 3027 د، 5د 7 د): لا توصيات الآن.
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 1 صفقة، مجموع +1.4R
