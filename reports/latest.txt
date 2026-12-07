@@ -1,4 +1,31 @@
-🥇 مراقب الدهب v2 — 2026-12-07 08:11 القاهرة
-السعر الفوري 3769.8 | عقود آجلة 3779.6 | الفرق -9.8
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 1 صفقة، مجموع +1.4R
+📊 ملخص السوق — 2026-12-07 09:17 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3793.60
+الاتجاه: يومي هابط | ساعة صاعد قوي | RSI 48 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 4157.70 | متوسط الحركة اليومية (ATR) 129.62
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • Gold falls as firm dollar shifts focus to Fed meeting - Reuters
+  • Gold and Silver Price Forecast: Rebound Faces a Fed Hike and CPI Test - FXEmpire
+  • Gold price prediction today: What's the gold outlook for December 7, 2026 week? - The Times of India
+التوصية: شراء (ميل صاعد) (نتيجة +3 من 7)
+مستويات للدراسة: دخول ~3793.60 | وقف 3599.17 | هدف 4085.25 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0834
+الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 27 | MACD سالب
+دعم قريب 1.0792 | مقاومة قريبة 1.1251 | متوسط الحركة اليومية (ATR) 0.0063
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com
+  • EUR/USD Price Forecast: Declines below 1.0850, retains bearish tone amid oversold conditions - FXStreet
+  • US Dollar Price Forecast: DXY Holds 104.81 as EUR/USD, GBP/USD Stall Near 20-Month Lows - FXEmpire
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -2 من 7)
+
+*الاسترليني/دولار* — السعر 1.2996
+الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 33 | MACD سالب
+دعم قريب 1.2920 | مقاومة قريبة 1.3459 | متوسط الحركة اليومية (ATR) 0.0072
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • British Pound Technical Outlook: GBP/USD Breaks Below 1.30—Bears Face Critical Support Test - StoneX
+  • GBP/USD Price Forecast: Downside pauses as US Dollar’s rally is being questioned - FXStreet
+  • US Dollar Price Forecast: DXY Holds 104.81 as EUR/USD, GBP/USD Stall Near 20-Month Lows - FXEmpire
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +1 من 7)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
