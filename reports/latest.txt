@@ -1,27 +1,4 @@
-📊 ملخص السوق — 2026-12-08 09:01 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3809.00
-الاتجاه: يومي هابط | ساعة صاعد قوي | RSI 50 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 4156.20 | متوسط الحركة اليومية (ATR) 128.74
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +2 من 7)
-
-*اليورو/دولار* — السعر 1.0877
-الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 35 | MACD سالب
-دعم قريب 1.0792 | مقاومة قريبة 1.1171 | متوسط الحركة اليومية (ATR) 0.0066
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com
-  • EUR/USD (EURUSD=X) live rate, chart and news - Yahoo Finance UK
-  • Euro Technical Outlook: EUR/USD November Breakdown Holds—Bears Face Exhaustion Risk - StoneX
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +0 من 7)
-
-*الاسترليني/دولار* — السعر 1.2996
-الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 33 | MACD سالب
-دعم قريب 1.2920 | مقاومة قريبة 1.3356 | متوسط الحركة اليومية (ATR) 0.0070
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - StoneX
-  • GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance UK
-  • Fed, DXY, GBP/USD, AUD/USD, USD/CAD, Gold Weekly Technical Outlook - FOREX.com
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -1 من 7)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-08 14:54 القاهرة
+السعر الفوري 3766.3 | عقود آجلة 3795.1 | الفرق -28.8
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 2 صفقة، مجموع +0.4R
