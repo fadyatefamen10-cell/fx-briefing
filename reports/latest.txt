@@ -1,32 +1,4 @@
-📊 ملخص السوق — 2026-12-09 09:32 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3783.80
-الاتجاه: يومي هابط | ساعة هابط | RSI 48 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 4074.70 | متوسط الحركة اليومية (ATR) 122.86
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Gold ticks up with Fed rate decision on tap - Reuters
-  • Gold (XAU/USD) Price Forecast: Bullish Momentum Faces Key Test - FXEmpire
-  • Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus - Kitco
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~3783.80 | وقف 3968.09 | هدف 3507.37 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0861
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 33 | MACD سالب
-دعم قريب 1.0792 | مقاومة قريبة 1.1104 | متوسط الحركة اليومية (ATR) 0.0064
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - StoneX
-  • EUR/USD, Gold Forecast: Two trades to Watch - FOREX.com
-  • US Dollar Price Forecast: DXY Holds 104.64 as EUR/USD Stays Capped, GBP/USD Tests 1.3022 - FXEmpire
-التوصية: بيع (ميل هابط) (نتيجة -4 من 7)
-مستويات للدراسة: دخول ~1.0861 | وقف 1.0957 | هدف 1.0718 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.3012
-الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 35 | MACD سالب
-دعم قريب 1.2920 | مقاومة قريبة 1.3282 | متوسط الحركة اليومية (ATR) 0.0066
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • British Pound Technical Outlook: GBP/USD Breaks Below 1.30—Bears Face Critical Support Test - StoneX
-  • GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance Singapore
-  • U.S. Dollar Pulls Back From Session Highs: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY - FXEmpire
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -1 من 7)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-09 14:55 القاهرة
+السعر الفوري 3777.9 | عقود آجلة 3800.0 | الفرق -22.1
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 2 صفقة، مجموع +0.4R
