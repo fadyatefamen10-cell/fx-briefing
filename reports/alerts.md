@@ -138,3 +138,19 @@
 📰 Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire
 📰 Gold and silver prices could rally despite a Fed hike if markets see the end in sight – Heraeus - Kitco
 ⚠️ تحليل فقط وليس نصيحة. نسب النجاح من اختبار تاريخي ولا تضمن المستقبل. السعر من عقود آجلة متأخرة ~10 دقائق، تأكد من سعر وسيطك.
+
+## 2026-12-09T06:02:04+00:00
+📅 تحليل الدهب اليومي — 2026-12-09 (القاهرة)
+السعر الفوري 3756.5 | عقود آجلة 3781.0 (الفرق -25.1)
+اليوم السابق: أعلى 3801.2 | أدنى 3753.8 | إغلاق 3772.0
+نقاط الارتكاز: محور 3775.7 | مقاومة1 3797.5 | دعم1 3750.1
+الاتجاه: 15د هابط | ساعة هابط | 4 ساعات صاعد | يومي هابط
+مجموع المدارس الفنية والأخبار: -1.1 من 6 (لا اتجاه واضح)
+أقرب دعوم: 3754.0 , 3752.9 | أقرب مقاومات: 3778.5 , 3788.8
+سيناريو: فوق 3778.5 يزيد احتمال الصعود، وتحت 3754.0 يزيد احتمال الهبوط. بينهم انتظر.
+📅 أخبار قوية اليوم (دولار): FOMC Economic Projections الساعة 21:00; FOMC Statement الساعة 21:00; Federal Funds Rate الساعة 21:00; FOMC Press Conference الساعة 21:30
+📰 Dollar at 21-month peak before Fed, kiwi firms after RBNZ hike - Yahoo Finance
+📰 British Pound faces downside as US Dollar gains ahead of Fed rate decision - FXStreet
+📰 Bloomberg Dollar Spot Index Edges Up as Investors Await Fed Decision and U.S. Inflation Data - TradingView
+📰 US Dollar Outlook for 2027 Shifts as Inflation and Interest Rates Influence Forecasts - Los Cerritos Community News
+⚠️ تحليل فقط وليس نصيحة. نسب النجاح من اختبار تاريخي ولا تضمن المستقبل. السعر من عقود آجلة متأخرة ~10 دقائق، تأكد من سعر وسيطك.
