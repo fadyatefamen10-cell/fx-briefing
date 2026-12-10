@@ -1,31 +1,4 @@
-📊 ملخص السوق — 2026-12-10 09:37 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3799.80
-الاتجاه: يومي هابط | ساعة صاعد | RSI 49 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 4005.90 | متوسط الحركة اليومية (ATR) 126.00
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Gold Prices Fall Amid Inflation Concerns - WSJ
-  • Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC
-  • Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -1 من 7)
-
-*اليورو/دولار* — السعر 1.0874
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 35 | MACD سالب
-دعم قريب 1.0792 | مقاومة قريبة 1.1072 | متوسط الحركة اليومية (ATR) 0.0065
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD, USD/CAD, GBP/USD Weekly Technical Outlook - StoneX
-  • EUR/USD (EURUSD=X) live rate, chart and news - Yahoo Finance UK
-  • EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - FOREX.com
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -2 من 7)
-
-*الاسترليني/دولار* — السعر 1.3029
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 38 | MACD سالب
-دعم قريب 1.2920 | مقاومة قريبة 1.3250 | متوسط الحركة اليومية (ATR) 0.0066
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - StoneX
-  • GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance UK
-  • GBP/USD Price Forecast: 20-day EMA to act as key barrier - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~1.3029 | وقف 1.3128 | هدف 1.2880 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-10 16:16 القاهرة
+السعر الفوري 3773.8 | عقود آجلة 3797.1 | الفرق -23.3
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 3 صفقة، مجموع +1.9R
