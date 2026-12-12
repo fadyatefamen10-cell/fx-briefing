@@ -1,4 +1,32 @@
-🥇 مراقب الدهب v2 — 2026-12-11 21:56 القاهرة
-السعر الفوري 3720.4 | عقود آجلة 3739.8 | الفرق -19.4
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 5 صفقة، مجموع +4.3R
+📊 ملخص السوق — 2026-12-12 09:13 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3743.70
+الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 45 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 3927.20 | متوسط الحركة اليومية (ATR) 125.43
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • Gold Could Gain Up to 20% Next Year, Industry Body Says - WSJ
+  • Gold Price Forecast: Is $3,400 the Floor? The Signal That Could Confirm a Bottom - FXEmpire
+  • Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets - Yahoo Finance
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -1 من 7)
+
+*اليورو/دولار* — السعر 1.0762
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 28 | MACD سالب
+دعم قريب 1.0765 | مقاومة قريبة 1.1031 | متوسط الحركة اليومية (ATR) 0.0071
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • EUR/USD, Gold Forecast: Two trades to Watch - www.stonex.com
+  • EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com
+  • EUR/USD Forecast: ECB expected hike unlikely to save the Euro - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
+مستويات للدراسة: دخول ~1.0762 | وقف 1.0868 | هدف 1.0603 (نسبة 1:1.5)
+
+*الاسترليني/دولار* — السعر 1.2908
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 30 | MACD سالب
+دعم قريب 1.2897 | مقاومة قريبة 1.3224 | متوسط الحركة اليومية (ATR) 0.0073
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - www.stonex.com
+  • Pound Sterling to US Dollar Exchange Rate December 15 2026 - Robinhood
+  • GBP/USD (GBPUSD=X) Live Rate, Chart & News - Yahoo Finance - Yahoo! Finance Canada
+التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
+مستويات للدراسة: دخول ~1.2908 | وقف 1.3018 | هدف 1.2742 (نسبة 1:1.5)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
