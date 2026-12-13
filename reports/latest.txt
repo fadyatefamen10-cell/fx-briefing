@@ -1,33 +1,5 @@
-📊 ملخص السوق — 2026-12-13 09:45 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3743.70
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 45 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 3927.20 | متوسط الحركة اليومية (ATR) 125.43
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Gold prices fell sharply in 2026. Will they recover in 2027? - Euronews.com
-  • Gold Rate Today in India, 13 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo
-  • Gold bullion on track for worst performance since 2013, price fell 31%, another 15% dip likely—What should investors do? - Livemint
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~3743.70 | وقف 3931.84 | هدف 3461.49 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0762
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 28 | MACD سالب
-دعم قريب 1.0765 | مقاومة قريبة 1.1031 | متوسط الحركة اليومية (ATR) 0.0071
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • EUR/USD, Gold Forecast: Two trades to Watch - FOREX.com
-  • EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - FOREX.com
-  • Dollar Fades As T-note Yields Drop on Oil Plunge - Nasdaq
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.0762 | وقف 1.0868 | هدف 1.0603 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2918
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 32 | MACD سالب
-دعم قريب 1.2897 | مقاومة قريبة 1.3224 | متوسط الحركة اليومية (ATR) 0.0068
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • GBP/USD, DAX Forecast: Two trades to watch - FOREX.com
-  • Sterling pares losses as softer dollar lifts GBP/USD, but weak UK GDP keeps bears in control - VT Markets
-  • Sterling hovers near 20-month USD lows as flat UK GDP fuels BoE cut bets - VT Markets
-التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
-مستويات للدراسة: دخول ~1.2918 | وقف 1.3020 | هدف 1.2765 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-14 01:53 القاهرة
+السعر الفوري 3734.5 | عقود آجلة 3757.5 | الفرق -23.0
+⚠️ شموع ياهو متأخرة (ساعة 3043 د، 5د 8 د): لا توصيات الآن.
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 5 صفقة، مجموع +4.3R
