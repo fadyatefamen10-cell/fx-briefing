@@ -1,33 +1,5 @@
-📊 ملخص السوق — 2026-12-16 08:39 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3699.20
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 43 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 107.27
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters
-  • Gold price today, Tuesday, December 15, 2026: Gold slides back to early-December prices - Yahoo Finance
-  • January 2027 Gold Price Outlook: Three Scenarios - GoldSilver
-التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~3699.20 | وقف 3860.11 | هدف 3457.84 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0741
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 29 | MACD سالب
-دعم قريب 1.0723 | مقاومة قريبة 1.1012 | متوسط الحركة اليومية (ATR) 0.0067
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD forecast: why the ECB is unlikely to deliver a dovish hike - FOREX.com
-  • EUR/USD Price Forecast: Downside likely extend below 1.0700 - FXStreet
-  • EUR/USD (EURUSD=X) live rate, chart and news - Yahoo Finance Australia
-التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~1.0741 | وقف 1.0842 | هدف 1.0589 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2815
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 26 | MACD سالب
-دعم قريب 1.2812 | مقاومة قريبة 1.3173 | متوسط الحركة اليومية (ATR) 0.0075
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance UK
-  • Pound Sterling to US Dollar Exchange Rate December 17 2026 - Robinhood
-  • USD/JPY Eyes Resistance, GBP/USD Eyes Support - www.stonex.com
-التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~1.2815 | وقف 1.2927 | هدف 1.2647 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-16 15:16 القاهرة
+السعر الفوري 3637.9 | عقود آجلة 3669.7 | الفرق -31.8
+لا توجد فرصة الآن: انتظار.
+⛔ خبر قوي قريب: لا دخول جديد حول وقته.
+سجل التجربة (paper): 5 صفقة، مجموع +4.3R
