@@ -1,4 +1,31 @@
-🥇 مراقب الدهب v2 — 2026-12-18 08:25 القاهرة
-السعر الفوري 3675.3 | عقود آجلة 3694.1 | الفرق -18.8
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 9 صفقة، مجموع +7.9R
+📊 ملخص السوق — 2026-12-18 08:39 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3690.60
+الاتجاه: يومي هابط قوي | ساعة هابط | RSI 44 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 104.48
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters
+  • Gold Price Today on December 17, 2026 - USA Today
+  • Gold set for second weekly fall as Fed rate concerns loom - CNBC
+التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
+مستويات للدراسة: دخول ~3690.60 | وقف 3847.32 | هدف 3455.52 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0742
+الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 35 | MACD سالب
+دعم قريب 1.0668 | مقاومة قريبة 1.1006 | متوسط الحركة اليومية (ATR) 0.0073
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - www.stonex.com
+  • EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - Forex.com
+  • EUR/USD Price Forecast: Holds gains above 1.0700, but technical bias stays negative - FXStreet
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -1 من 7)
+
+*الاسترليني/دولار* — السعر 1.2813
+الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 30 | MACD سالب
+دعم قريب 1.2723 | مقاومة قريبة 1.3143 | متوسط الحركة اليومية (ATR) 0.0084
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • GBP/USD, AUD/USD, Gold Weekly Technical Outlook - www.stonex.com
+  • GBP/USD, Oil Forecast: Two trades to watch - Forex.com
+  • Pound Sterling to US Dollar Exchange Rate December 21 2026 - Robinhood
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +1 من 7)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
