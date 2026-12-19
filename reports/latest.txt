@@ -1,4 +1,33 @@
-🥇 مراقب الدهب v2 — 2026-12-18 20:51 القاهرة
-السعر الفوري 3657.1 | عقود آجلة 3675.0 | الفرق -17.9
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 10 صفقة، مجموع +9.8R
+📊 ملخص السوق — 2026-12-19 08:31 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3677.90
+الاتجاه: يومي هابط قوي | ساعة هابط | RSI 43 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 107.62
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com
+  • Current price of gold as of December 18, 2026 - Fortune
+  • Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters
+التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
+مستويات للدراسة: دخول ~3677.90 | وقف 3839.33 | هدف 3435.75 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0669
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 30 | MACD سالب
+دعم قريب 1.0668 | مقاومة قريبة 1.0990 | متوسط الحركة اليومية (ATR) 0.0072
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - www.stonex.com
+  • EURUSD extends decline on dollar strength Italy concerns - Forex.com
+  • Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes - www.stonex.com
+التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
+مستويات للدراسة: دخول ~1.0669 | وقف 1.0776 | هدف 1.0508 (نسبة 1:1.5)
+
+*الاسترليني/دولار* — السعر 1.2772
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 27 | MACD سالب
+دعم قريب 1.2723 | مقاومة قريبة 1.3135 | متوسط الحركة اليومية (ATR) 0.0079
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • British Pound Technical Outlook: GBP/USD Breaks Below 1.30—Bears Face Critical Support Test - www.stonex.com
+  • GBP/USD, DAX Forecast: Two trades to watch - Forex.com
+  • GBP/USD forecast: Pound set to break $1.30 barrier? | Technical Tuesday - www.stonex.com
+التوصية: بيع (ميل هابط) (نتيجة -4 من 7)
+مستويات للدراسة: دخول ~1.2772 | وقف 1.2891 | هدف 1.2594 (نسبة 1:1.5)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
