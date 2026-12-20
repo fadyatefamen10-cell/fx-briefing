@@ -1,33 +1,5 @@
-📊 ملخص السوق — 2026-12-20 08:35 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3677.90
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 43 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 107.62
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com
-  • Gold Rate Today in India, 20 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo
-  • Wall Street tips gold price comeback towards record highs - Mining.com.au
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~3677.90 | وقف 3839.33 | هدف 3435.75 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0669
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 30 | MACD سالب
-دعم قريب 1.0668 | مقاومة قريبة 1.0990 | متوسط الحركة اليومية (ATR) 0.0072
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - www.stonex.com
-  • EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - Forex.com
-  • Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments - Nasdaq
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.0669 | وقف 1.0776 | هدف 1.0508 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2772
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 27 | MACD سالب
-دعم قريب 1.2723 | مقاومة قريبة 1.3135 | متوسط الحركة اليومية (ATR) 0.0079
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - www.stonex.com
-  • GBP/USD, DAX Forecast: Two trades to watch - Forex.com
-  • GBP/USD, DAX Forecast: Two trades to watch - Forex.com
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.2772 | وقف 1.2891 | هدف 1.2594 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-21 01:31 القاهرة
+السعر الفوري 3667.3 | عقود آجلة 3683.9 | الفرق -16.6
+⚠️ شموع ياهو متأخرة (ساعة 3021 د، 5د 6 د): لا توصيات الآن.
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 10 صفقة، مجموع +9.8R
