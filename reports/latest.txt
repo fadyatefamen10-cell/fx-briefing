@@ -1,33 +1,4 @@
-📊 ملخص السوق — 2026-12-21 08:59 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3670.60
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 43 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 104.40
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • Gold Price Forecast: Strong Dollar Raises Risk of Another Selloff - FXEmpire
-  • Gold holds steady as markets await inflation data for Fed rate clues - Reuters
-  • Gold price in India: Rates on December 21 - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~3670.60 | وقف 3827.20 | هدف 3435.70 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0688
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 31 | MACD سالب
-دعم قريب 1.0668 | مقاومة قريبة 1.0990 | متوسط الحركة اليومية (ATR) 0.0072
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - Forex.com
-  • EUR/USD Price Forecast: Hangs near March 2025 low, seems vulnerable below 1.0700 - FXStreet
-  • Dollar off highs but supported as traders prepare to stand down for holidays - www.marketscreener.com
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.0688 | وقف 1.0796 | هدف 1.0527 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2783
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 27 | MACD سالب
-دعم قريب 1.2723 | مقاومة قريبة 1.3135 | متوسط الحركة اليومية (ATR) 0.0079
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - www.stonex.com
-  • Pound Sterling Price News & Forecast: GBP/USD kicks off the new week on a positive note - FXStreet
-  • GBP/USD, DAX Forecast: Two trades to watch - Forex.com
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~1.2783 | وقف 1.2902 | هدف 1.2604 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-21 14:49 القاهرة
+السعر الفوري 3636.0 | عقود آجلة 3653.9 | الفرق -17.9
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 10 صفقة، مجموع +9.8R
