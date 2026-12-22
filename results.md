@@ -2,7 +2,7 @@
 
 What the bot signalled, at 1.5% risk. Not the user's account.
 
-Updated 2026-12-22T19:55:14Z
+Updated 2026-12-22T20:00:34Z
 
 | | |
 |---|---|
