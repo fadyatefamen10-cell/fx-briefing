@@ -1,33 +1,4 @@
-📊 ملخص السوق — 2026-12-22 08:46 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3618.10
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 40 | MACD سالب
-دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 101.41
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Gold Feb 27 (GC=F) stock price, news, quote and history - Yahoo Finance UK
-  • Gold hits near three-week low as US rate hike bets weigh - Reuters
-  • Gold Price on 21 December 2026 - Gold Price
-التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
-مستويات للدراسة: دخول ~3618.10 | وقف 3770.21 | هدف 3389.93 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0680
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 31 | MACD سالب
-دعم قريب 1.0668 | مقاومة قريبة 1.0990 | متوسط الحركة اليومية (ATR) 0.0070
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - www.stonex.com
-  • DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com
-  • EUR/USD Price Forecast: AI inflows into US warn of 10th straight weekly loss - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
-مستويات للدراسة: دخول ~1.0680 | وقف 1.0785 | هدف 1.0523 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2746
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 25 | MACD سالب
-دعم قريب 1.2723 | مقاومة قريبة 1.3135 | متوسط الحركة اليومية (ATR) 0.0081
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • GBP/USD Forecast: UK Inflation Adds Pressure Ahead of BoE - www.stonex.com
-  • DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com
-  • Pound Sterling Price News & Forecast: GBP/USD struggles to gain any meaningful traction - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -4 من 7)
-مستويات للدراسة: دخول ~1.2746 | وقف 1.2867 | هدف 1.2565 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-22 14:24 القاهرة
+السعر الفوري 3590.8 | عقود آجلة 3606.9 | الفرق -16.1
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 10 صفقة، مجموع +9.8R
