@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:55:12Z",
+ "generated": "2026-12-22T21:00:16Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -41,12 +41,12 @@
   "to_target_pct": 9.5
  },
  "today": {
-  "date": "2026-12-22",
-  "setups": 1,
-  "filled": 1,
+  "date": "2026-12-23",
+  "setups": 0,
+  "filled": 0,
   "wins": 0,
-  "losses": 1,
-  "r": -1.0
+  "losses": 0,
+  "r": 0
  },
  "open": null,
  "trades": [
