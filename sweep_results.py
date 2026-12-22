@@ -378,7 +378,10 @@ def daily_text(h, risk_pct=1.5, daily_loss_pct=5.0, symbol="XAU/USD", day=None):
 def maybe_daily_summary(h, send, risk_pct=1.5, account=10000.0, symbol="XAU/USD", daily_loss_pct=5.0):
     """Send the day's summary once, at 09:00 Cairo, covering the day that just closed."""
     now = datetime.now(timezone.utc)
-    if now.hour < _summary_utc_hour(now):
+    send_h = _summary_utc_hour(now)
+    # a morning window only: 09:00-15:00 Cairo. If every run in it failed, the day
+    # is picked up by the next morning's summary instead of landing at a random hour.
+    if not (send_h <= now.hour < send_h + 6):
         return False
     # the bot day that ended at 21:00 UTC yesterday
     day = (now + timedelta(hours=PLATFORM_TZ_HOURS) - timedelta(days=1)).strftime("%Y-%m-%d")
