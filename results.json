@@ -1,0 +1,84 @@
+{
+ "generated": "2026-12-22T13:28:11Z",
+ "symbol": "XAU/USD",
+ "note": "Records what the bot signalled. Not the user's account, not a broker record.",
+ "challenge": {
+  "name": "FundingPips 2-step standard",
+  "target_pct": 8.0,
+  "max_loss_pct": 10.0,
+  "daily_loss_pct": 5.0,
+  "profit_pct": -1.5,
+  "to_target_pct": 9.5,
+  "worst_day_pct": -1.5,
+  "drawdown_pct": -1.5
+ },
+ "summary": {
+  "since": "2026-12-22T12:25:00Z",
+  "setups": 1,
+  "announced": 0,
+  "filled": 1,
+  "closed": 1,
+  "expired": 0,
+  "open": 0,
+  "wins": 0,
+  "losses": 1,
+  "win_rate": 0.0,
+  "r_total": -1.0,
+  "r_avg": -1.0,
+  "best_day": -1.0,
+  "worst_day": -1.0,
+  "max_dd": -1.0,
+  "days": 1,
+  "by_day": {
+   "2026-12-22": -1.0
+  },
+  "risk_pct": 1.5,
+  "daily_loss_pct": 5.0,
+  "account": 10000,
+  "profit_pct": -1.5,
+  "worst_day_pct": -1.5,
+  "drawdown_pct": -1.5,
+  "to_target_pct": 9.5
+ },
+ "today": {
+  "date": "2026-12-22",
+  "setups": 1,
+  "filled": 1,
+  "wins": 0,
+  "losses": 1,
+  "r": -1.0
+ },
+ "open": null,
+ "trades": [
+  {
+   "id": "1797896400",
+   "symbol": "XAU/USD",
+   "signal": "2026-12-21T23:40:00Z",
+   "side": "short",
+   "entry": 3623.59,
+   "stop": 3630.23,
+   "tp": [
+    3616.95,
+    3610.31,
+    3603.67
+   ],
+   "risk": 6.64,
+   "valid_bars": 8,
+   "announced": false,
+   "filled": true,
+   "filled_at": "2026-12-21T23:45:00Z",
+   "filled_ts": 1797896700,
+   "tp_hit": [
+    false,
+    false,
+    false
+   ],
+   "bars": 2,
+   "outcome": "stop",
+   "r": -1.0,
+   "closed_at": "2026-12-21T23:55:00Z",
+   "seeded": true,
+   "note": "Reconstructed from sweep_state.json when the results record was added. The setup was never announced (the orphan-fill fix), the fill and the stop were tracked live."
+  }
+ ]
+}

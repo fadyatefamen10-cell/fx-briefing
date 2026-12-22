@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "sweep-alerts"
           git config user.email "sweep-alerts@users.noreply.github.com"
-          git add reports/sweep_state.json || true
+          git add reports/sweep_state.json reports/sweep_history.json results.json results.md || true
           git diff --cached --quiet && exit 0
-          git commit -m "sweep state"
+          git commit -m "sweep state + results"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

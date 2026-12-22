@@ -23,6 +23,7 @@ import urllib.request
 from datetime import datetime, timezone, timedelta
 
 import gold_sweep_fvg as S
+import sweep_results as R
 
 # ---------------------------------------------------------------- settings
 def _env(name, default, cast=float):
@@ -203,6 +204,20 @@ def main():
             txt = S.telegram_text(ev, CFG, ACCOUNT, SYMBOL)
             if txt:
                 send(txt)
+
+    # 3) keep the running record: what the bot signalled, not anyone's account
+    try:
+        hist = R.load()
+        s = ev.get("setup") or ev.get("filled") or ev.get("invalidated")
+        if s:
+            R.record_setup(hist, s, announced=(str(s.get("t")) in st["sent"]), symbol=SYMBOL)
+        R.update(hist, bars5)
+        R.write_outputs(hist, RISK_PCT, ACCOUNT, SYMBOL, DAILY_LOSS_PCT)
+        if R.maybe_daily_summary(hist, send, RISK_PCT, ACCOUNT, SYMBOL, DAILY_LOSS_PCT):
+            log("daily summary sent for", hist.get("last_summary_day"))
+        R.save(hist)
+    except Exception as e:
+        log("results layer failed:", e)
 
     save_state(st)
     return 0
