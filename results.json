@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:28:11Z",
+ "generated": "2026-12-22T13:28:38Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -34,7 +34,7 @@
   },
   "risk_pct": 1.5,
   "daily_loss_pct": 5.0,
-  "account": 10000,
+  "account": 10000.0,
   "profit_pct": -1.5,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5,
