@@ -189,12 +189,15 @@ def main():
                 st["sent"][key] = ev["setup"]["t"]
     elif ev.get("event") == "filled" and ("fill:" + key) not in st["sent"]:
         f = ev["filled"]
-        txt = S.telegram_text(ev, CFG, ACCOUNT, SYMBOL)
-        if txt and send(txt):
-            st["sent"]["fill:" + key] = f.get("filled_at", ev["key"])
-            st["open"] = {"t": f.get("filled_at", ev["key"]), "side": f["side"],
-                          "entry": f["entry"], "sl": f["sl"],
-                          "tp1": (f.get("tps") or [None])[0], "be": False}
+        st["sent"]["fill:" + key] = f.get("filled_at", ev["key"])
+        st["open"] = {"t": f.get("filled_at", ev["key"]), "side": f["side"],
+                      "entry": f["entry"], "sl": f["sl"],
+                      "tp1": (f.get("tps") or [None])[0], "be": False}
+        # only announce a fill whose setup we already announced
+        if key in st["sent"]:
+            txt = S.telegram_text(ev, CFG, ACCOUNT, SYMBOL)
+            if txt:
+                send(txt)
 
     save_state(st)
     return 0
