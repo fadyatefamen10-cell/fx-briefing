@@ -338,11 +338,17 @@ def _markdown(p):
 
 
 # ---------------------------------------------------------------- daily message
-def _ny_close_utc(now):
-    """The New York cash close in UTC: 22:00 UTC in winter, 21:00 UTC in summer."""
-    month = now.month
-    offset = 4 if 3 <= month <= 10 else 5
-    return (17 + offset) % 24
+def _cairo_offset(now):
+    """Cairo runs on UTC+2, or UTC+3 while Egypt's daylight saving is on (late April to late October)."""
+    return 3 if 5 <= now.month <= 9 else 2
+
+
+def _summary_utc_hour(now):
+    """09:00 in Cairo, expressed in UTC: 07:00 in winter, 06:00 in summer.
+
+    Morning, not midnight: Fady reads it before the London open, not half asleep.
+    """
+    return (9 - _cairo_offset(now)) % 24
 
 
 def daily_text(h, risk_pct=1.5, daily_loss_pct=5.0, symbol="XAU/USD", day=None):
@@ -370,12 +376,11 @@ def daily_text(h, risk_pct=1.5, daily_loss_pct=5.0, symbol="XAU/USD", day=None):
 
 
 def maybe_daily_summary(h, send, risk_pct=1.5, account=10000.0, symbol="XAU/USD", daily_loss_pct=5.0):
-    """Send the day's summary once, after the New York close."""
+    """Send the day's summary once, at 09:00 Cairo, covering the day that just closed."""
     now = datetime.now(timezone.utc)
-    close_h = _ny_close_utc(now)
-    if now.hour < close_h:
+    if now.hour < _summary_utc_hour(now):
         return False
-    # the platform day that just ended (the bot's day starts at 21:00 UTC)
+    # the bot day that ended at 21:00 UTC yesterday
     day = (now + timedelta(hours=PLATFORM_TZ_HOURS) - timedelta(days=1)).strftime("%Y-%m-%d")
     if h.get("last_summary_day") == day:
         return False
