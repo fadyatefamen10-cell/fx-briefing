@@ -25,11 +25,22 @@ from datetime import datetime, timezone, timedelta
 import gold_sweep_fvg as S
 
 # ---------------------------------------------------------------- settings
-ENABLED = str(os.environ.get("SWEEP_ALERTS_ENABLED", "0")).strip().lower() in ("1", "true", "yes")
-RISK_PCT = float(os.environ.get("SWEEP_RISK_PCT", "1.5"))
-ACCOUNT = float(os.environ.get("SWEEP_ACCOUNT", "10000"))
-MAX_DAILY_STOPS = int(os.environ.get("SWEEP_MAX_DAILY_STOPS", "2"))
-DAILY_LOSS_PCT = float(os.environ.get("SWEEP_DAILY_LOSS_PCT", "5.0"))
+def _env(name, default, cast=float):
+    """GitHub passes an empty string for an unset repository variable; treat that as unset."""
+    raw = str(os.environ.get(name, "") or "").strip()
+    if not raw:
+        return default
+    try:
+        return cast(raw)
+    except ValueError:
+        return default
+
+
+ENABLED = str(os.environ.get("SWEEP_ALERTS_ENABLED", "") or "").strip().lower() in ("1", "true", "yes")
+RISK_PCT = _env("SWEEP_RISK_PCT", 1.5, float)
+ACCOUNT = _env("SWEEP_ACCOUNT", 10000.0, float)
+MAX_DAILY_STOPS = _env("SWEEP_MAX_DAILY_STOPS", 2, int)
+DAILY_LOSS_PCT = _env("SWEEP_DAILY_LOSS_PCT", 5.0, float)
 SYMBOL = os.environ.get("SWEEP_SYMBOL", "XAU/USD")
 
 STATE_F = "reports/sweep_state.json"
