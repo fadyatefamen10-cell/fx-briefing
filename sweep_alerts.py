@@ -162,9 +162,14 @@ def main():
                     op["sl"] = op["entry"]
             hit = (op["side"] == 1 and b["l"] <= op["sl"]) or (op["side"] == -1 and b["h"] >= op["sl"])
             if hit:
-                st["stops_day"]["n"] += 1
-                log("stop hit, losses today:", st["stops_day"]["n"])
-                send("ستوب - %s\nخسائر اليوم: %d" % (SYMBOL, st["stops_day"]["n"]))
+                if op.get("be"):
+                    # breakeven exit after TP1: not a loss, does not count toward the daily guard
+                    log("breakeven exit after TP1")
+                    send("خروج على الدخول بعد TP1 - %s (مش خسارة)" % SYMBOL)
+                else:
+                    st["stops_day"]["n"] += 1
+                    log("stop hit, losses today:", st["stops_day"]["n"])
+                    send("ستوب - %s\nخسائر اليوم: %d" % (SYMBOL, st["stops_day"]["n"]))
                 op = None
                 break
         st["open"] = op
