@@ -1,0 +1,38 @@
+name: sweep-alerts
+on:
+  schedule:
+    - cron: "*/5 * * * 1-5"
+    - cron: "*/5 23 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sweep-alerts
+  cancel-in-progress: false
+jobs:
+  sweep:
+    # off unless the repository variable SWEEP_ALERTS_ENABLED is "true"
+    if: ${{ vars.SWEEP_ALERTS_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run sweep alerts
+        run: python3 sweep_alerts.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TWELVE_DATA_API_KEY: ${{ secrets.TWELVE_DATA_API_KEY }}
+          SWEEP_ALERTS_ENABLED: ${{ vars.SWEEP_ALERTS_ENABLED }}
+          SWEEP_RISK_PCT: ${{ vars.SWEEP_RISK_PCT }}
+          SWEEP_ACCOUNT: ${{ vars.SWEEP_ACCOUNT }}
+          SWEEP_MAX_DAILY_STOPS: ${{ vars.SWEEP_MAX_DAILY_STOPS }}
+          SWEEP_DAILY_LOSS_PCT: ${{ vars.SWEEP_DAILY_LOSS_PCT }}
+      - name: Save state
+        run: |
+          git config user.name "sweep-alerts"
+          git config user.email "sweep-alerts@users.noreply.github.com"
+          git add reports/sweep_state.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "sweep state"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
