@@ -1,13 +1,14 @@
-📅 تحليل الدهب اليومي — 2026-12-22 (القاهرة)
-السعر الفوري 3610.4 | عقود آجلة 3620.5 (الفرق -9.4)
-اليوم السابق: أعلى 3698.6 | أدنى 3619.4 | إغلاق 3626.5
-نقاط الارتكاز: محور 3648.1 | مقاومة1 3676.9 | دعم1 3597.7
+📅 تحليل الدهب اليومي — 2026-12-23 (القاهرة)
+السعر الفوري 3592.3 | عقود آجلة 3612.0 (الفرق -19.4)
+اليوم السابق: أعلى 3627.0 | أدنى 3564.5 | إغلاق 3587.9
+نقاط الارتكاز: محور 3593.1 | مقاومة1 3621.8 | دعم1 3559.3
 الاتجاه: 15د هابط | ساعة هابط | 4 ساعات هابط | يومي هابط
-مجموع المدارس الفنية والأخبار: -3.2 من 6 (ميل بيع)
-أقرب دعوم:  | أقرب مقاومات: 3637.0 , 3671.5
-📅 أخبار قوية اليوم (دولار): لا يوجد
-📰 Gold slips to near three-week low as rate-hike bets lift yields - Reuters
-📰 Gold Prices Remain Broadly Stable Ahead of US Inflation Data as Dollar Strength Limits Gains - Yahoo Finance
-📰 Gold News: Gold Slips Despite Softer Dollar as Fed Rate Hike Bets Hold Firm - FXEmpire
-📰 US Dollar: Fed rate bets leave room for weakness in 2027 - Rabobank - FXStreet
+مجموع المدارس الفنية والأخبار: -2.9 من 6 (ميل بيع)
+أقرب دعوم: 3564.5 | أقرب مقاومات: 3607.4 , 3619.0
+سيناريو: فوق 3607.4 يزيد احتمال الصعود، وتحت 3564.5 يزيد احتمال الهبوط. بينهم انتظر.
+📅 أخبار قوية اليوم (دولار): Core PCE Price Index m/m الساعة 15:30; Final GDP q/q الساعة 15:30
+📰 Gold Feb 27 (GC=F) stock price, news, quote and history - Yahoo Finance UK
+📰 Gold (XAU/USD) Price Forecast: Deeper Correction Puts Major Support in Focus - FXEmpire
+📰 Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off - BullionVault
+📰 Gold price in India: Rates on December 23 - FXStreet
 ⚠️ تحليل فقط وليس نصيحة. نسب النجاح من اختبار تاريخي ولا تضمن المستقبل. السعر من عقود آجلة متأخرة ~10 دقائق، تأكد من سعر وسيطك.
