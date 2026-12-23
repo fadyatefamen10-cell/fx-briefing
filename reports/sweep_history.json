@@ -45,15 +45,15 @@
    "risk": 3.4259,
    "valid_bars": 8,
    "announced": true,
-   "filled": false,
-   "filled_at": null,
-   "filled_ts": null,
+   "filled": true,
+   "filled_at": "2026-12-23T08:10:00Z",
+   "filled_ts": 1798013400,
    "tp_hit": [
     false,
     false,
     false
    ],
-   "bars": 0,
+   "bars": 1,
    "outcome": "open",
    "r": null,
    "closed_at": null
