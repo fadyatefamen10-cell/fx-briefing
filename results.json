@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:00:18Z",
+ "generated": "2026-12-23T18:05:30Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -7,50 +7,78 @@
   "target_pct": 8.0,
   "max_loss_pct": 10.0,
   "daily_loss_pct": 5.0,
-  "profit_pct": -1.0,
-  "to_target_pct": 9.0,
+  "profit_pct": -0.5,
+  "to_target_pct": 8.5,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5
  },
  "summary": {
   "since": "2026-12-22T12:25:00Z",
-  "setups": 2,
+  "setups": 3,
   "announced": 1,
-  "filled": 2,
-  "closed": 2,
+  "filled": 3,
+  "closed": 3,
   "expired": 0,
   "open": 0,
-  "wins": 1,
+  "wins": 2,
   "losses": 1,
-  "win_rate": 50.0,
-  "r_total": -0.667,
-  "r_avg": -0.334,
-  "best_day": 0.333,
+  "win_rate": 66.7,
+  "r_total": -0.334,
+  "r_avg": -0.111,
+  "best_day": 0.666,
   "worst_day": -1.0,
   "max_dd": -1.0,
   "days": 2,
   "by_day": {
    "2026-12-22": -1.0,
-   "2026-12-23": 0.333
+   "2026-12-23": 0.666
   },
   "risk_pct": 1.5,
   "daily_loss_pct": 5.0,
   "account": 10000.0,
-  "profit_pct": -1.0,
+  "profit_pct": -0.5,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5,
-  "to_target_pct": 9.0
+  "to_target_pct": 8.5
  },
  "today": {
   "date": "2026-12-23",
-  "setups": 1,
-  "filled": 1,
-  "wins": 1,
+  "setups": 2,
+  "filled": 2,
+  "wins": 2,
   "losses": 0,
-  "r": 0.333
+  "r": 0.666
  },
  "open": null,
  "trades": [
+  {
+   "id": "1798029900",
+   "symbol": "XAU/USD",
+   "signal": "2026-12-23T12:45:00Z",
+   "side": "long",
+   "entry": 3598.98,
+   "stop": 3595.4,
+   "tp": [
+    3602.55,
+    3606.13,
+    3609.7
+   ],
+   "risk": 3.5752,
+   "valid_bars": 8,
+   "announced": false,
+   "filled": true,
+   "filled_at": "2026-12-23T12:55:00Z",
+   "filled_ts": 1798030500,
+   "tp_hit": [
+    true,
+    false,
+    false
+   ],
+   "bars": 2,
+   "outcome": "tp1",
+   "r": 0.333,
+   "closed_at": "2026-12-23T13:00:00Z"
+  },
   {
    "id": "1798013100",
    "symbol": "XAU/USD",
