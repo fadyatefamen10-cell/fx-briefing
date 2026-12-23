@@ -31,6 +31,6 @@
    "note": "Reconstructed from sweep_state.json when the results record was added. The setup was never announced (the orphan-fill fix), the fill and the stop were tracked live."
   }
  ],
- "last_summary_day": null,
+ "last_summary_day": "2026-12-22",
  "since": "2026-12-22T12:25:00Z"
 }
