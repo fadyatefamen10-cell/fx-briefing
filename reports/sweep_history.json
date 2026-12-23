@@ -53,10 +53,10 @@
     false,
     false
    ],
-   "bars": 8,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 9,
+   "outcome": "tp1",
+   "r": 0.333,
+   "closed_at": "2026-12-23T08:50:00Z"
   }
  ],
  "last_summary_day": "2026-12-22",

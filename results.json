@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:50:11Z",
+ "generated": "2026-12-23T08:55:13Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -7,8 +7,8 @@
   "target_pct": 8.0,
   "max_loss_pct": 10.0,
   "daily_loss_pct": 5.0,
-  "profit_pct": -1.5,
-  "to_target_pct": 9.5,
+  "profit_pct": -1.0,
+  "to_target_pct": 9.0,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5
  },
@@ -17,65 +17,39 @@
   "setups": 2,
   "announced": 1,
   "filled": 2,
-  "closed": 1,
+  "closed": 2,
   "expired": 0,
-  "open": 1,
-  "wins": 0,
+  "open": 0,
+  "wins": 1,
   "losses": 1,
-  "win_rate": 0.0,
-  "r_total": -1.0,
-  "r_avg": -1.0,
-  "best_day": -1.0,
+  "win_rate": 50.0,
+  "r_total": -0.667,
+  "r_avg": -0.334,
+  "best_day": 0.333,
   "worst_day": -1.0,
   "max_dd": -1.0,
-  "days": 1,
+  "days": 2,
   "by_day": {
-   "2026-12-22": -1.0
+   "2026-12-22": -1.0,
+   "2026-12-23": 0.333
   },
   "risk_pct": 1.5,
   "daily_loss_pct": 5.0,
   "account": 10000.0,
-  "profit_pct": -1.5,
+  "profit_pct": -1.0,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5,
-  "to_target_pct": 9.5
+  "to_target_pct": 9.0
  },
  "today": {
   "date": "2026-12-23",
   "setups": 1,
   "filled": 1,
-  "wins": 0,
+  "wins": 1,
   "losses": 0,
-  "r": 0
+  "r": 0.333
  },
- "open": {
-  "id": "1798013100",
-  "symbol": "XAU/USD",
-  "signal": "2026-12-23T08:05:00Z",
-  "side": "short",
-  "entry": 3607.58,
-  "stop": 3611.01,
-  "tp": [
-   3604.15,
-   3600.73,
-   3597.3
-  ],
-  "risk": 3.4259,
-  "valid_bars": 8,
-  "announced": true,
-  "filled": true,
-  "filled_at": "2026-12-23T08:10:00Z",
-  "filled_ts": 1798013400,
-  "tp_hit": [
-   true,
-   false,
-   false
-  ],
-  "bars": 8,
-  "outcome": "open",
-  "r": null,
-  "closed_at": null
- },
+ "open": null,
  "trades": [
   {
    "id": "1798013100",
@@ -100,10 +74,10 @@
     false,
     false
    ],
-   "bars": 8,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 9,
+   "outcome": "tp1",
+   "r": 0.333,
+   "closed_at": "2026-12-23T08:50:00Z"
   },
   {
    "id": "1797896400",
