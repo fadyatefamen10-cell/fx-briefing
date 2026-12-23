@@ -1,4 +1,33 @@
-🥇 مراقب الدهب v2 — 2026-12-23 08:06 القاهرة
-السعر الفوري 3592.3 | عقود آجلة 3611.7 | الفرق -19.4
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 12 صفقة، مجموع +10.7R
+📊 ملخص السوق — 2026-12-23 08:46 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3607.60
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 39 | MACD سالب
+دعم قريب 3425.20 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 95.41
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com
+  • Gold Feb 27 (GC=F) stock price, news, quote and history - Yahoo Finance UK
+  • Gold (XAU/USD) Price Forecast: Deeper Correction Puts Major Support in Focus - FXEmpire
+التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
+مستويات للدراسة: دخول ~3607.60 | وقف 3750.71 | هدف 3392.93 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0680
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 33 | MACD سالب
+دعم قريب 1.0668 | مقاومة قريبة 1.0990 | متوسط الحركة اليومية (ATR) 0.0069
+الأخبار: ميل محايد (تقدير بسيط من العناوين)
+  • EUR/USD forecast: ECB set to keep door open to further hikes in 2027 - www.stonex.com
+  • EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - Forex.com
+  • EUR/USD Forecast: Bears eye downside as US PCE looms - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
+مستويات للدراسة: دخول ~1.0680 | وقف 1.0785 | هدف 1.0524 (نسبة 1:1.5)
+
+*الاسترليني/دولار* — السعر 1.2761
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 26 | MACD سالب
+دعم قريب 1.2723 | مقاومة قريبة 1.3135 | متوسط الحركة اليومية (ATR) 0.0081
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • US Dollar Price Action Setups: USD/JPY, GBP/USD, USD/CAD - Forex.com
+  • GBP/USD Forecast: UK Inflation Adds Pressure Ahead of BoE - www.stonex.com
+  • Pound Sterling Price News & Forecast: GBP/USD falls ahead of November US PCE - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -4 من 7)
+مستويات للدراسة: دخول ~1.2761 | وقف 1.2882 | هدف 1.2578 (نسبة 1:1.5)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
