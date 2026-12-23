@@ -29,6 +29,34 @@
    "closed_at": "2026-12-21T23:55:00Z",
    "seeded": true,
    "note": "Reconstructed from sweep_state.json when the results record was added. The setup was never announced (the orphan-fill fix), the fill and the stop were tracked live."
+  },
+  {
+   "id": "1798013100",
+   "symbol": "XAU/USD",
+   "signal": "2026-12-23T08:05:00Z",
+   "side": "short",
+   "entry": 3607.58,
+   "stop": 3611.01,
+   "tp": [
+    3604.15,
+    3600.73,
+    3597.3
+   ],
+   "risk": 3.4259,
+   "valid_bars": 8,
+   "announced": true,
+   "filled": false,
+   "filled_at": null,
+   "filled_ts": null,
+   "tp_hit": [
+    false,
+    false,
+    false
+   ],
+   "bars": 0,
+   "outcome": "open",
+   "r": null,
+   "closed_at": null
   }
  ],
  "last_summary_day": "2026-12-22",
