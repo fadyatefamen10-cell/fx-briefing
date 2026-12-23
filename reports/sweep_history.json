@@ -49,11 +49,11 @@
    "filled_at": "2026-12-23T08:10:00Z",
    "filled_ts": 1798013400,
    "tp_hit": [
-    false,
+    true,
     false,
     false
    ],
-   "bars": 3,
+   "bars": 4,
    "outcome": "open",
    "r": null,
    "closed_at": null
