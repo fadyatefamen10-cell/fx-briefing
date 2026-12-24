@@ -471,3 +471,6 @@
 📰 Gold heads for weekly dip as Fed rate-hike bets weigh - Reuters
 📰 Gold price today, Wednesday, December 23, 2026: Gold experts weigh in on next year after a disappointing 2026 - Yahoo Finance
 ⚠️ تحليل فقط وليس نصيحة. نسب النجاح من اختبار تاريخي ولا تضمن المستقبل. السعر من عقود آجلة متأخرة ~10 دقائق، تأكد من سعر وسيطك.
+
+## 2026-12-24T08:27:04+00:00
+⚠️ تنبيه بيانات: شموع الدهب المجانية (ياهو) متوقفة من حوالي 0 ساعة. المراقب شغال لكن مش هيطلع فرص لحد ما البيانات ترجع. السكوت دلوقتي معناه إن مفيش بيانات، مش إن مفيش فرصة.

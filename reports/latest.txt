@@ -1,31 +1,5 @@
-📊 ملخص السوق — 2026-12-24 08:47 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3669.30
-الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 45 | MACD سالب
-دعم قريب 3549.90 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 89.70
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Gold Price Today on December 23, 2026 - USA Today
-  • Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com
-  • Gold heads for weekly dip as Fed rate-hike bets weigh - Reuters
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة -1 من 7)
-
-*اليورو/دولار* — السعر 1.0687
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 33 | MACD سالب
-دعم قريب 1.0665 | مقاومة قريبة 1.0987 | متوسط الحركة اليومية (ATR) 0.0068
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • EUR/USD Outlook: Is the Pair Setting Up for a Major Reversal in the New Year? - Forex.com
-  • EUR/USD Price Forecast: Looks fragile near its immediate support level near 1.0660 - FXStreet
-  • EUR/USD Price Forecast — EURUSD (1.0674) 1.0827 Upside Target on 3.4% Core PCE and ECB's 2.75% Hike - TradingNEWS
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~1.0687 | وقف 1.0789 | هدف 1.0535 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2766
-الاتجاه: يومي هابط قوي | ساعة صاعد | RSI 28 | MACD سالب
-دعم قريب 1.2723 | مقاومة قريبة 1.3135 | متوسط الحركة اليومية (ATR) 0.0079
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • GBP/USD, AUD/USD, Gold Weekly Technical Outlook - www.stonex.com
-  • Pound Sterling Price News & Forecast: GBP/USD regains positive traction on Thursday - FXStreet
-  • GBP/USD, Oil Forecast: Two trades to watch - Forex.com
-التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +0 من 7)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-24 10:27 القاهرة
+السعر الفوري 3654.1 | عقود آجلة 3666.6 | الفرق -12.5
+⚠️ شموع ياهو متأخرة (ساعة 256 د، 5د 7 د): لا توصيات الآن.
+لا توجد فرصة الآن: انتظار.
+سجل التجربة (paper): 14 صفقة، مجموع +10.1R
