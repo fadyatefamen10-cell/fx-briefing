@@ -85,6 +85,34 @@
    "outcome": "tp1",
    "r": 0.333,
    "closed_at": "2026-12-23T13:00:00Z"
+  },
+  {
+   "id": "1798117500",
+   "symbol": "XAU/USD",
+   "signal": "2026-12-24T13:05:00Z",
+   "side": "long",
+   "entry": 3639.63,
+   "stop": 3635.04,
+   "tp": [
+    3644.21,
+    3648.8,
+    3653.39
+   ],
+   "risk": 4.5869,
+   "valid_bars": 8,
+   "announced": true,
+   "filled": false,
+   "filled_at": null,
+   "filled_ts": null,
+   "tp_hit": [
+    false,
+    false,
+    false
+   ],
+   "bars": 0,
+   "outcome": "open",
+   "r": null,
+   "closed_at": null
   }
  ],
  "last_summary_day": "2026-12-23",
