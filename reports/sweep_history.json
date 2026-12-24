@@ -101,18 +101,18 @@
    "risk": 4.5869,
    "valid_bars": 8,
    "announced": true,
-   "filled": false,
-   "filled_at": null,
-   "filled_ts": null,
+   "filled": true,
+   "filled_at": "2026-12-24T13:20:00Z",
+   "filled_ts": 1798118400,
    "tp_hit": [
-    false,
+    true,
     false,
     false
    ],
-   "bars": 0,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 1,
+   "outcome": "tp1",
+   "r": 0.333,
+   "closed_at": "2026-12-24T13:20:00Z"
   }
  ],
  "last_summary_day": "2026-12-23",
