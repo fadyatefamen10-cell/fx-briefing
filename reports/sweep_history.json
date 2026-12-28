@@ -222,9 +222,9 @@
     false
    ],
    "bars": 0,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "outcome": "expired",
+   "r": 0.0,
+   "closed_at": "2026-12-28T15:05:00Z"
   }
  ],
  "last_summary_day": "2026-12-27",
