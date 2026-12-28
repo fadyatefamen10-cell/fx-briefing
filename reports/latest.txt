@@ -1,33 +1,9 @@
-📊 ملخص السوق — 2026-12-28 17:29 (القاهرة)
-
-*الدهب (XAU/USD)* — السعر 3606.50
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 40 | MACD سالب
-دعم قريب 3581.60 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 89.03
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com
-  • Gold slides over 1% as strong dollar, Fed hike bets weigh - Reuters
-  • Gold Price Today on December 28, 2026 - USA Today
-التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~3606.50 | وقف 3740.04 | هدف 3406.19 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0672
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 32 | MACD سالب
-دعم قريب 1.0665 | مقاومة قريبة 1.0932 | متوسط الحركة اليومية (ATR) 0.0067
-الأخبار: ميل محايد (تقدير بسيط من العناوين)
-  • EUR/USD forecast: euro stays vulnerable as dollar holds firm | FOREX Friday - www.stonex.com
-  • EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - Forex.com
-  • EURUSD: Euro Heads for Worst Year Since 2015 as King Dollar Reigns. Can 2027 Turn the Tide? - TradingView
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.0672 | وقف 1.0774 | هدف 1.0521 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2775
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 31 | MACD سالب
-دعم قريب 1.2723 | مقاومة قريبة 1.3095 | متوسط الحركة اليومية (ATR) 0.0081
-الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
-  • US Dollar Price Forecast: DXY Holds 106.07 Before Fed Minutes as EUR/USD, GBP/USD Slip - Yahoo! Finance Canada
-  • US Dollar Price Forecast: DXY Holds 106.07 Before Fed Minutes as EUR/USD, GBP/USD Slip - FXEmpire
-  • British Pound stays pressured as US Dollar gains on Fed caution, US-China tensions - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -3 من 7)
-مستويات للدراسة: دخول ~1.2775 | وقف 1.2897 | هدف 1.2592 (نسبة 1:1.5)
-
-⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
+🥇 مراقب الدهب v2 — 2026-12-28 19:51 القاهرة
+السعر الفوري 3589.7 | عقود آجلة 3599.5 | الفرق -9.8
+الفرص الحالية (الأقوى أولا):
+⭐ بيع (SEL_A) دخول ~ 3593.5 | وقف 3621.2 | هدف1 3565.8 | هدف2 3538.2 | هدف3 3510.5
+   إدارة: عند هدف1 اقفل 40% وانقل الوقف للدخول، هدف2 30%، هدف3 30%.
+   إبطال: إغلاق شمعة ساعة عند الوقف أو أبعد، أو انقلاب المجموع للاتجاه المعاكس
+   سبب: مجموع المدارس -3.8 من 6
+   موثوقية: اختبار سنتين: نجاح ~65% مع جني جزئي، متوسط +0.34R للصفقة، فرصة كل 1-2 أسبوع
+سجل التجربة (paper): 14 صفقة، مجموع +10.1R
