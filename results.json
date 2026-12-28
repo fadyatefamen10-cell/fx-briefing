@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:50:12Z",
+ "generated": "2026-12-28T19:55:13Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -7,8 +7,8 @@
   "target_pct": 8.0,
   "max_loss_pct": 10.0,
   "daily_loss_pct": 5.0,
-  "profit_pct": -0.0,
-  "to_target_pct": 8.0,
+  "profit_pct": 0.5,
+  "to_target_pct": 7.5,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5
  },
@@ -16,15 +16,15 @@
   "since": "2026-12-22T12:25:00Z",
   "setups": 9,
   "announced": 5,
-  "filled": 4,
-  "closed": 8,
+  "filled": 5,
+  "closed": 9,
   "expired": 4,
-  "open": 1,
-  "wins": 3,
+  "open": 0,
+  "wins": 4,
   "losses": 1,
-  "win_rate": 75.0,
-  "r_total": -0.001,
-  "r_avg": -0.0,
+  "win_rate": 80.0,
+  "r_total": 0.332,
+  "r_avg": 0.037,
   "best_day": 0.666,
   "worst_day": -1.0,
   "max_dd": -1.0,
@@ -33,52 +33,25 @@
    "2026-12-22": -1.0,
    "2026-12-23": 0.666,
    "2026-12-24": 0.333,
-   "2026-12-28": 0.0
+   "2026-12-28": 0.333
   },
   "risk_pct": 1.5,
   "daily_loss_pct": 5.0,
   "account": 10000.0,
-  "profit_pct": -0.0,
+  "profit_pct": 0.5,
   "worst_day_pct": -1.5,
   "drawdown_pct": -1.5,
-  "to_target_pct": 8.0
+  "to_target_pct": 7.5
  },
  "today": {
   "date": "2026-12-28",
   "setups": 5,
-  "filled": 0,
-  "wins": 0,
+  "filled": 1,
+  "wins": 1,
   "losses": 0,
-  "r": 0.0
+  "r": 0.333
  },
- "open": {
-  "id": "1798486200",
-  "symbol": "XAU/USD",
-  "signal": "2026-12-28T19:30:00Z",
-  "side": "short",
-  "entry": 3590.34,
-  "stop": 3593.58,
-  "tp": [
-   3587.1,
-   3583.85,
-   3580.61
-  ],
-  "risk": 3.2422,
-  "valid_bars": 8,
-  "announced": true,
-  "filled": false,
-  "filled_at": null,
-  "filled_ts": null,
-  "tp_hit": [
-   false,
-   false,
-   false
-  ],
-  "bars": 0,
-  "outcome": "open",
-  "r": null,
-  "closed_at": null
- },
+ "open": null,
  "trades": [
   {
    "id": "1798486200",
@@ -95,18 +68,18 @@
    "risk": 3.2422,
    "valid_bars": 8,
    "announced": true,
-   "filled": false,
-   "filled_at": null,
-   "filled_ts": null,
+   "filled": true,
+   "filled_at": "2026-12-28T19:50:00Z",
+   "filled_ts": 1798487400,
    "tp_hit": [
-    false,
+    true,
     false,
     false
    ],
-   "bars": 0,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 1,
+   "outcome": "tp1",
+   "r": 0.333,
+   "closed_at": "2026-12-28T19:50:00Z"
   },
   {
    "id": "1798467900",
