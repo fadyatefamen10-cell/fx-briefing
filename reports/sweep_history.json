@@ -333,7 +333,7 @@
     false,
     false
    ],
-   "bars": 30,
+   "bars": 31,
    "outcome": "open",
    "r": null,
    "closed_at": null
@@ -361,7 +361,7 @@
     false,
     false
    ],
-   "bars": 32,
+   "bars": 33,
    "outcome": "open",
    "r": null,
    "closed_at": null
