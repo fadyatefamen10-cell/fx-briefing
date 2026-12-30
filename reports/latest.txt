@@ -1,4 +1,33 @@
-🥇 مراقب الدهب v2 — 2026-12-30 11:58 القاهرة
-السعر الفوري 3549.5 | عقود آجلة 3558.6 | الفرق -9.1
-لا توجد فرصة الآن: انتظار.
-سجل التجربة (paper): 15 صفقة، مجموع +10.5R
+📊 ملخص السوق — 2026-12-30 15:37 (القاهرة)
+
+*الدهب (XAU/USD)* — السعر 3537.90
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 36 | MACD سالب
+دعم قريب 0.00 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 336.39
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • Gold steadies as firm dollar limits upside - Reuters
+  • Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire
+  • Gold price falls to a five-week low ahead of the Fed minutes - Kitco
+التوصية: بيع (ميل هابط) (نتيجة -7 من 7)
+مستويات للدراسة: دخول ~3537.90 | وقف 4042.49 | هدف 2781.02 (نسبة 1:1.5)
+
+*اليورو/دولار* — السعر 1.0611
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 29 | MACD سالب
+دعم قريب 1.0600 | مقاومة قريبة 1.0894 | متوسط الحركة اليومية (ATR) 0.0070
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • EUR/USD weekly outlook: ECB hike in focus after eighth straight weekly loss - Forex.com
+  • EUR/USD forecast: dollar eases as US data surprises fade at Christmas - www.stonex.com
+  • EUR/USD Price Forecast: Downfall extends to near 1.0600 - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
+مستويات للدراسة: دخول ~1.0611 | وقف 1.0717 | هدف 1.0453 (نسبة 1:1.5)
+
+*الاسترليني/دولار* — السعر 1.2717
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 28 | MACD سالب
+دعم قريب 1.2699 | مقاومة قريبة 1.3062 | متوسط الحركة اليومية (ATR) 0.0084
+الأخبار: ميل سلبي (تقدير بسيط من العناوين)
+  • GBP/USD, DAX Forecast: Two trades to watch - www.stonex.com
+  • GBP/USD Rate December 31 2026 - Robinhood
+  • Pound Sterling Price News & Forecast: GBP/USD trades with mild losses near 1.2730 - FXStreet
+التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
+مستويات للدراسة: دخول ~1.2717 | وقف 1.2843 | هدف 1.2529 (نسبة 1:1.5)
+
+⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
