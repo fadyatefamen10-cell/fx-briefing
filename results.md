@@ -2,7 +2,7 @@
 
 What the bot signalled, at 1.5% risk. Not the user's account.
 
-Updated 2026-12-30T03:40:24Z
+Updated 2026-12-30T03:45:12Z
 
 | | |
 |---|---|
@@ -26,7 +26,7 @@ Updated 2026-12-30T03:40:24Z
 
 ## Open trade
 
-XAU/USD SHORT, entry 3548.97, stop 3557.90, TP 3540.05 / 3531.12 / 3522.19, filled 2026-12-30T02:15:00Z, 17 bars held
+XAU/USD SHORT, entry 3548.97, stop 3557.90, TP 3540.05 / 3531.12 / 3522.19, filled 2026-12-30T02:15:00Z, 18 bars held
 
 ## Recent trades
 
