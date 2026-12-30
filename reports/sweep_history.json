@@ -333,10 +333,10 @@
     false,
     false
    ],
-   "bars": 31,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 32,
+   "outcome": "stop",
+   "r": -1.0,
+   "closed_at": "2026-12-30T05:00:00Z"
   },
   {
    "id": "1798596600",
@@ -361,10 +361,10 @@
     false,
     false
    ],
-   "bars": 33,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 34,
+   "outcome": "stop",
+   "r": -1.0,
+   "closed_at": "2026-12-30T05:00:00Z"
   }
  ],
  "last_summary_day": "2026-12-28",
