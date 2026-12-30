@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:15:11Z",
+ "generated": "2026-12-30T02:20:13Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -14,12 +14,12 @@
  },
  "summary": {
   "since": "2026-12-22T12:25:00Z",
-  "setups": 12,
+  "setups": 13,
   "announced": 7,
-  "filled": 7,
+  "filled": 8,
   "closed": 11,
   "expired": 4,
-  "open": 1,
+  "open": 2,
   "wins": 6,
   "losses": 1,
   "win_rate": 85.7,
@@ -46,41 +46,69 @@
  },
  "today": {
   "date": "2026-12-30",
-  "setups": 2,
-  "filled": 1,
+  "setups": 3,
+  "filled": 2,
   "wins": 1,
   "losses": 0,
   "r": 0.333
  },
  "open": {
-  "id": "1798596300",
+  "id": "1798596600",
   "symbol": "XAU/USD",
-  "signal": "2026-12-30T02:05:00Z",
+  "signal": "2026-12-30T02:10:00Z",
   "side": "short",
-  "entry": 3552.12,
+  "entry": 3548.97,
   "stop": 3557.9,
   "tp": [
-   3546.34,
-   3540.56,
-   3534.77
+   3540.05,
+   3531.12,
+   3522.19
   ],
-  "risk": 5.7802,
+  "risk": 8.9288,
   "valid_bars": 8,
-  "announced": true,
-  "filled": false,
-  "filled_at": null,
-  "filled_ts": null,
+  "announced": false,
+  "filled": true,
+  "filled_at": "2026-12-30T02:15:00Z",
+  "filled_ts": 1798596900,
   "tp_hit": [
    false,
    false,
    false
   ],
-  "bars": 0,
+  "bars": 1,
   "outcome": "open",
   "r": null,
   "closed_at": null
  },
  "trades": [
+  {
+   "id": "1798596600",
+   "symbol": "XAU/USD",
+   "signal": "2026-12-30T02:10:00Z",
+   "side": "short",
+   "entry": 3548.97,
+   "stop": 3557.9,
+   "tp": [
+    3540.05,
+    3531.12,
+    3522.19
+   ],
+   "risk": 8.9288,
+   "valid_bars": 8,
+   "announced": false,
+   "filled": true,
+   "filled_at": "2026-12-30T02:15:00Z",
+   "filled_ts": 1798596900,
+   "tp_hit": [
+    false,
+    false,
+    false
+   ],
+   "bars": 1,
+   "outcome": "open",
+   "r": null,
+   "closed_at": null
+  },
   {
    "id": "1798596300",
    "symbol": "XAU/USD",
