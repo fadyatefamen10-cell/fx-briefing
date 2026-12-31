@@ -2,16 +2,16 @@
 
 What the bot signalled, at 1.5% risk. Not the user's account.
 
-Updated 2026-12-31T11:00:21Z
+Updated 2026-12-31T11:05:12Z
 
 | | |
 |---|---|
-| Setups | 14 (8 announced) |
+| Setups | 15 (8 announced) |
 | Filled | 10 |
-| Closed | 14 (wins 6 / losses 4, 60.0%) |
-| Expired unfilled | 4 |
+| Closed | 15 (wins 6 / losses 4, 60.0%) |
+| Expired unfilled | 5 |
 | Running total | -2.00R (-3.00%) |
-| Average | -0.143R |
+| Average | -0.133R |
 | Best day / worst day | +0.67R / -1.67R |
 | Max drawdown | -3.00R (-4.50%) |
 | Days recorded | 6 |
@@ -28,6 +28,7 @@ Updated 2026-12-31T11:00:21Z
 
 | signal (UTC) | side | entry | stop | filled | outcome | R | closed (UTC) |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31T05:10:00Z | short | 3574.86 | 3578.72 | no | expired | +0.00 | 2026-12-31T05:50:00Z |
 | 2026-12-31T10:45:00Z | long | 3551.63 | 3549.66 | yes | stop | -1.00 | 2026-12-31T10:55:00Z |
 | 2026-12-30T02:10:00Z | short | 3548.97 | 3557.90 | yes | stop | -1.00 | 2026-12-30T05:00:00Z |
 | 2026-12-30T02:05:00Z | short | 3552.12 | 3557.90 | yes | stop | -1.00 | 2026-12-30T05:00:00Z |
