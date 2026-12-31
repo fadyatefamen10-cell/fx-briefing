@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:55:12Z",
+ "generated": "2026-12-31T11:00:21Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -7,79 +7,53 @@
   "target_pct": 8.0,
   "max_loss_pct": 10.0,
   "daily_loss_pct": 5.0,
-  "profit_pct": -1.5,
-  "to_target_pct": 9.5,
+  "profit_pct": -3.0,
+  "to_target_pct": 11.0,
   "worst_day_pct": -2.5,
-  "drawdown_pct": -3.0
+  "drawdown_pct": -4.5
  },
  "summary": {
   "since": "2026-12-22T12:25:00Z",
   "setups": 14,
   "announced": 8,
   "filled": 10,
-  "closed": 13,
+  "closed": 14,
   "expired": 4,
-  "open": 1,
+  "open": 0,
   "wins": 6,
-  "losses": 3,
-  "win_rate": 66.7,
-  "r_total": -1.002,
-  "r_avg": -0.077,
+  "losses": 4,
+  "win_rate": 60.0,
+  "r_total": -2.002,
+  "r_avg": -0.143,
   "best_day": 0.666,
   "worst_day": -1.667,
-  "max_dd": -2.0,
-  "days": 5,
+  "max_dd": -3.0,
+  "days": 6,
   "by_day": {
    "2026-12-22": -1.0,
    "2026-12-23": 0.666,
    "2026-12-24": 0.333,
    "2026-12-28": 0.666,
-   "2026-12-30": -1.667
+   "2026-12-30": -1.667,
+   "2026-12-31": -1.0
   },
   "risk_pct": 1.5,
   "daily_loss_pct": 5.0,
   "account": 10000.0,
-  "profit_pct": -1.5,
+  "profit_pct": -3.0,
   "worst_day_pct": -2.5,
-  "drawdown_pct": -3.0,
-  "to_target_pct": 9.5
+  "drawdown_pct": -4.5,
+  "to_target_pct": 11.0
  },
  "today": {
   "date": "2026-12-31",
   "setups": 1,
   "filled": 1,
   "wins": 0,
-  "losses": 0,
-  "r": 0
+  "losses": 1,
+  "r": -1.0
  },
- "open": {
-  "id": "1798713900",
-  "symbol": "XAU/USD",
-  "signal": "2026-12-31T10:45:00Z",
-  "side": "long",
-  "entry": 3551.63,
-  "stop": 3549.66,
-  "tp": [
-   3553.59,
-   3555.55,
-   3557.51
-  ],
-  "risk": 1.9621,
-  "valid_bars": 8,
-  "announced": true,
-  "filled": true,
-  "filled_at": "2026-12-31T10:50:00Z",
-  "filled_ts": 1798714200,
-  "tp_hit": [
-   false,
-   false,
-   false
-  ],
-  "bars": 1,
-  "outcome": "open",
-  "r": null,
-  "closed_at": null
- },
+ "open": null,
  "trades": [
   {
    "id": "1798713900",
@@ -104,10 +78,10 @@
     false,
     false
    ],
-   "bars": 1,
-   "outcome": "open",
-   "r": null,
-   "closed_at": null
+   "bars": 2,
+   "outcome": "stop",
+   "r": -1.0,
+   "closed_at": "2026-12-31T10:55:00Z"
   },
   {
    "id": "1798596600",
