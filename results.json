@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:15:08Z",
+ "generated": "2027-01-01T10:20:08Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -76,7 +76,7 @@
    false,
    false
   ],
-  "bars": 17,
+  "bars": 18,
   "outcome": "open",
   "r": null,
   "closed_at": null
@@ -105,7 +105,7 @@
     false,
     false
    ],
-   "bars": 17,
+   "bars": 18,
    "outcome": "open",
    "r": null,
    "closed_at": null
