@@ -1,33 +1,32 @@
-📊 ملخص السوق — 2026-12-31 15:50 (القاهرة)
+📊 ملخص السوق — 2027-01-01 16:26 (القاهرة)
 
-*الدهب (XAU/USD)* — السعر 3564.00
-الاتجاه: يومي هابط قوي | ساعة هابط | RSI 39 | MACD سالب
-دعم قريب 0.00 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 326.64
+*الدهب (XAU/USD)* — السعر 3596.70
+الاتجاه: يومي هابط قوي | ساعة صاعد قوي | RSI 42 | MACD سالب
+دعم قريب 3519.40 | مقاومة قريبة 3881.20 | متوسط الحركة اليومية (ATR) 80.43
+الأخبار: ميل إيجابي (تقدير بسيط من العناوين)
+  • Gold price dip spurs buying in India and China - Mining.com
+  • UBS Maintains $5,000 Gold Price Target for End-2027 and Forecasts Silver at $90 as Precious Metals Recovery Expected - Yahoo Finance
+  • Gold Price Today on December 31, 2026 - USA Today
+التوصية: انتظار / مفيش أفضلية واضحة (نتيجة +1 من 7)
+
+*اليورو/دولار* — السعر 1.0552
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 26 | MACD سالب
+دعم قريب 1.0551 | مقاومة قريبة 1.0894 | متوسط الحركة اليومية (ATR) 0.0062
 الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset - ABC News - Breaking News, Latest News and Videos
-  • Gold Price Canada Today | Live Gold Price in CAD - Kitco
-  • Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981 - BullionVault
+  • EUR/USD forecast: weak PMIs undermine euro | ECB Preview - Forex.com
+  • EUR/USD Outlook: Euro Closes 2026 at Fresh Lows - www.stonex.com
+  • This chart shows Europe is (still) in trouble - investingLive
+التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
+مستويات للدراسة: دخول ~1.0552 | وقف 1.0645 | هدف 1.0411 (نسبة 1:1.5)
+
+*الاسترليني/دولار* — السعر 1.2667
+الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 25 | MACD سالب
+دعم قريب 1.2663 | مقاومة قريبة 1.3062 | متوسط الحركة اليومية (ATR) 0.0072
+الأخبار: ميل محايد (تقدير بسيط من العناوين)
+  • Pound Sterling - United States Dollar (GBP - USD) Exchange Rate - Business Insider
+  • GBP/USD Rate January 5 2027 - Robinhood
+  • GBP/USD Forecast: UK Inflation Adds Pressure Ahead of BoE - www.stonex.com
 التوصية: بيع (ميل هابط) (نتيجة -5 من 7)
-مستويات للدراسة: دخول ~3564.00 | وقف 4053.96 | هدف 2829.05 (نسبة 1:1.5)
-
-*اليورو/دولار* — السعر 1.0580
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 27 | MACD سالب
-دعم قريب 1.0562 | مقاومة قريبة 1.0894 | متوسط الحركة اليومية (ATR) 0.0067
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • EUR/USD, USD/CAD, Gold Weekly Technical Outlook - www.stonex.com
-  • EUR/USD and DXY Hit Opposite Momentum Extremes at Once - Forex.com
-  • EUR/USD Price Forecast: Recovers early losses as US Dollar retreats - FXStreet
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.0580 | وقف 1.0681 | هدف 1.0428 (نسبة 1:1.5)
-
-*الاسترليني/دولار* — السعر 1.2699
-الاتجاه: يومي هابط قوي | ساعة هابط قوي | RSI 27 | MACD سالب
-دعم قريب 1.2663 | مقاومة قريبة 1.3062 | متوسط الحركة اليومية (ATR) 0.0080
-الأخبار: ميل سلبي (تقدير بسيط من العناوين)
-  • GBP/USD, DAX Forecast: Two trades to watch - www.stonex.com
-  • GBP/USD, Oil Forecast: Two trades to watch - Forex.com
-  • US Dollar Price Forecast: DXY Tests 107.09 as EUR/USD, GBP/USD Slide After Fed Minutes - Yahoo Finance Singapore
-التوصية: بيع (ميل هابط) (نتيجة -6 من 7)
-مستويات للدراسة: دخول ~1.2699 | وقف 1.2820 | هدف 1.2518 (نسبة 1:1.5)
+مستويات للدراسة: دخول ~1.2667 | وقف 1.2775 | هدف 1.2505 (نسبة 1:1.5)
 
 ⚠️ تحليل فقط وليس نصيحة مالية. القرار والتنفيذ عندك يدوي. مفيش ضمان ربح.
