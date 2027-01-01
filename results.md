@@ -2,7 +2,7 @@
 
 What the bot signalled, at 1.5% risk. Not the user's account.
 
-Updated 2027-01-01T11:00:13Z
+Updated 2027-01-01T11:05:07Z
 
 | | |
 |---|---|
@@ -26,7 +26,7 @@ Updated 2027-01-01T11:00:13Z
 
 ## Open trade
 
-XAU/USD LONG, entry 3576.22, stop 3574.55, TP 3577.90 / 3579.57 / 3581.25, filled 2027-01-01T08:50:00Z, 26 bars held
+XAU/USD LONG, entry 3576.22, stop 3574.55, TP 3577.90 / 3579.57 / 3581.25, filled 2027-01-01T08:50:00Z, 27 bars held
 
 ## Recent trades
 
