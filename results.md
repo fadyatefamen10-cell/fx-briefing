@@ -2,11 +2,11 @@
 
 What the bot signalled, at 1.5% risk. Not the user's account.
 
-Updated 2027-01-01T08:45:07Z
+Updated 2027-01-01T08:50:08Z
 
 | | |
 |---|---|
-| Setups | 15 (8 announced) |
+| Setups | 16 (9 announced) |
 | Filled | 10 |
 | Closed | 15 (wins 6 / losses 4, 60.0%) |
 | Expired unfilled | 5 |
@@ -24,10 +24,15 @@ Updated 2027-01-01T08:45:07Z
 | Worst day against 5.0% daily limit | -2.50% |
 | Current drawdown against 10.0% max | -4.50% |
 
+## Open trade
+
+XAU/USD LONG, entry 3576.22, stop 3574.55, TP 3577.90 / 3579.57 / 3581.25, filled no, 0 bars held
+
 ## Recent trades
 
 | signal (UTC) | side | entry | stop | filled | outcome | R | closed (UTC) |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01T08:45:00Z | long | 3576.22 | 3574.55 | no | open |  |  |
 | 2026-12-31T10:45:00Z | long | 3551.63 | 3549.66 | yes | stop | -1.00 | 2026-12-31T10:55:00Z |
 | 2026-12-31T05:10:00Z | short | 3574.86 | 3578.72 | no | expired | +0.00 | 2026-12-31T05:50:00Z |
 | 2026-12-30T02:10:00Z | short | 3548.97 | 3557.90 | yes | stop | -1.00 | 2026-12-30T05:00:00Z |
