@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:40:07Z",
+ "generated": "2027-01-02T11:45:08Z",
  "symbol": "XAU/USD",
  "note": "Records what the bot signalled. Not the user's account, not a broker record.",
  "challenge": {
@@ -14,17 +14,17 @@
  },
  "summary": {
   "since": "2026-12-22T12:25:00Z",
-  "setups": 16,
+  "setups": 17,
   "announced": 9,
   "filled": 11,
-  "closed": 16,
-  "expired": 5,
+  "closed": 17,
+  "expired": 6,
   "open": 0,
   "wins": 7,
   "losses": 4,
   "win_rate": 63.6,
   "r_total": -1.669,
-  "r_avg": -0.104,
+  "r_avg": -0.098,
   "best_day": 0.666,
   "worst_day": -1.667,
   "max_dd": -3.0,
@@ -56,6 +56,34 @@
  },
  "open": null,
  "trades": [
+  {
+   "id": "1798751100",
+   "symbol": "XAU/USD",
+   "signal": "2026-12-31T21:05:00Z",
+   "side": "long",
+   "entry": 3572.43,
+   "stop": 3569.69,
+   "tp": [
+    3575.18,
+    3577.92,
+    3580.66
+   ],
+   "risk": 2.7419,
+   "valid_bars": 8,
+   "announced": false,
+   "filled": false,
+   "filled_at": null,
+   "filled_ts": null,
+   "tp_hit": [
+    false,
+    false,
+    false
+   ],
+   "bars": 0,
+   "outcome": "expired",
+   "r": 0.0,
+   "closed_at": "2026-12-31T21:45:00Z"
+  },
   {
    "id": "1798793100",
    "symbol": "XAU/USD",
